@@ -9,6 +9,7 @@ https://es.wikipedia.org/wiki/Anexo:Versiones_de_Ubuntu
 
 GNU/Linux Ubuntu: <br>
 https://www.stackscale.com/es/blog/ubuntu/
+https://es.wikipedia.org/wiki/Anexo:Versiones_de_Ubuntu
 
 MacOS: <br>
 https://www.macworld.com/article/1452744/nombres-versiones-macos.html
