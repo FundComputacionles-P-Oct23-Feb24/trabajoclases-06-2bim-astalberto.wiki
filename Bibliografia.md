@@ -8,10 +8,10 @@ https://www.debian.org/releases/index.es.html <br>
 https://es.wikipedia.org/wiki/Anexo:Versiones_de_Ubuntu
 
 GNU/Linux Ubuntu: <br>
-https://www.stackscale.com/es/blog/ubuntu/
+https://www.stackscale.com/es/blog/ubuntu/ <br>
 https://es.wikipedia.org/wiki/Anexo:Versiones_de_Ubuntu
 
 MacOS: <br>
-https://www.macworld.com/article/1452744/nombres-versiones-macos.html
+https://www.macworld.com/article/1452744/nombres-versiones-macos.html <br>
 https://www.apple.com
 
