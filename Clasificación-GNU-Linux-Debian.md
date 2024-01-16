@@ -1,2 +1,2 @@
-![Debian2](https://github.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-astalberto/blob/main/Debian2.jpg)
 ![Debian](https://github.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-astalberto/blob/main/Debian.png)
+![Debian2](https://github.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-astalberto/blob/main/Debian2.jpg)
