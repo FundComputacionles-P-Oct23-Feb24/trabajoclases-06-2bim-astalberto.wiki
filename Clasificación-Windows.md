@@ -1,1 +1,1 @@
-Welcome to the trabajoclases-06-2bim-astalberto wiki!
+![Windows](https://github.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-astalberto/blob/main/Windows.jpg)
