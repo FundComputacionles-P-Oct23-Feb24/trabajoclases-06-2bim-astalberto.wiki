@@ -15,3 +15,9 @@ MacOS: <br>
 https://www.macworld.com/article/1452744/nombres-versiones-macos.html <br>
 https://www.apple.com
 
+Android: <br>
+https://www.xatakandroid.com/sistema-operativo/todas-versiones-android-historia <br>
+https://www.android.com/intl/es_es/android-14/
+
+IOS: <br>
+
