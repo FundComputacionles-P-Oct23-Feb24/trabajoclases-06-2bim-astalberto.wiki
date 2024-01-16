@@ -4,7 +4,7 @@ https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions
 https://www.pcmag.com/encyclopedia/term/windows-versions
 
 GNU/Linux Debian: <br>
-https://www.debian.org/releases/index.es.html
+https://www.debian.org/releases/index.es.html <br>
 https://es.wikipedia.org/wiki/Anexo:Versiones_de_Ubuntu
 
 GNU/Linux Ubuntu: <br>
