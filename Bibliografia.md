@@ -1,15 +1,16 @@
-Windows:
+Windows: <br>
 https://microsoft.fandom.com/wiki/List_of_Microsoft_Windows_versions
 https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions
 https://www.pcmag.com/encyclopedia/term/windows-versions
 
-GNU/Linux Debian:
+GNU/Linux Debian: <br>
 https://www.debian.org/releases/index.es.html
+https://es.wikipedia.org/wiki/Anexo:Versiones_de_Ubuntu
 
-GNU/Linux Ubuntu:
+GNU/Linux Ubuntu: <br>
+https://www.stackscale.com/es/blog/ubuntu/
 
-
-MacOS:
+MacOS: <br>
 https://www.macworld.com/article/1452744/nombres-versiones-macos.html
 https://www.apple.com
 
