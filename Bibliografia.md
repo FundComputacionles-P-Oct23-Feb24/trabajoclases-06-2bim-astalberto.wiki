@@ -20,4 +20,6 @@ https://www.xatakandroid.com/sistema-operativo/todas-versiones-android-historia 
 https://www.android.com/intl/es_es/android-14/
 
 IOS: <br>
+https://es.wikipedia.org/wiki/Anexo:Historial_de_versiones_de_iOS
+https://www.macworld.com/article/1667880/lista-completa-versiones-ios.html
 
